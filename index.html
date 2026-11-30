@@ -121,6 +121,33 @@ footer{padding:30px 0}
  .contact{padding:27px;border-radius:17px}.panel{padding:23px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Project shorts strip */
+.project-shorts{display:flex;gap:18px;overflow-x:auto;padding:8px 3px 22px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--accent) var(--line)}
+.short-card{flex:0 0 230px;scroll-snap-align:start;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:var(--shadow)}
+.short-media{position:relative;aspect-ratio:9/14;background:linear-gradient(145deg,#202943,#655cff);overflow:hidden;color:#fff}
+.short-media img,.short-media video{width:100%;height:100%;object-fit:cover;display:block}
+.short-placeholder{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:1.5rem;font-weight:950;letter-spacing:-.06em;text-transform:uppercase}
+.short-overlay{position:absolute;inset:auto 0 0;padding:48px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff}
+.short-overlay strong{display:block;font-size:1.05rem;line-height:1.2}
+.short-overlay span{font-size:.72rem;opacity:.85}
+.short-info{padding:13px 14px 15px}
+.short-info p{font-size:.8rem;color:var(--muted);margin:0 0 8px;min-height:42px}
+.short-info a{font-size:.75rem;color:var(--accent);font-weight:850;text-decoration:none}
+.short-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 20px}
+.short-tools p{font-size:.82rem;color:var(--muted);margin:0}
+.admin-panel{margin-top:24px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:var(--shadow)}
+.admin-panel[hidden]{display:none}
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.admin-field label{display:block;font-size:.75rem;font-weight:800;margin:0 0 5px}
+.admin-field input,.admin-field textarea,.admin-field select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.admin-field.full{grid-column:1/-1}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.admin-list{display:grid;gap:8px;margin-top:18px}
+.admin-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:.82rem}
+.admin-row button{border:0;border-radius:8px;padding:7px 10px;background:#fee2e2;color:#991b1b;font-weight:800}
+@media(max-width:540px){.short-card{flex-basis:190px}.admin-grid{grid-template-columns:1fr}.admin-field.full{grid-column:auto}}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"57rdu57","url":"https://YOUR_DOMAIN.com/","description":"Web development studio building websites and e-commerce stores in Bangladesh.","areaServed":{"@type":"Country","name":"Bangladesh"},"priceRange":"৳৳"}
@@ -130,7 +157,7 @@ footer{padding:30px 0}
   <header class="topbar"><div class="wrap nav">
     <a class="logo" href="#" aria-label="57rdu57 home">57RDU<span>57</span></a>
     <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-      <a href="#services" data-en="Services" data-bn="সার্ভিস">Services</a><a href="#work" data-en="Work" data-bn="কাজ">Work</a><a href="#pricing" data-en="Pricing" data-bn="মূল্য">Pricing</a><a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+      <a href="#services" data-en="Services" data-bn="সার্ভিস">Services</a><a href="#work-preview" data-en="Work" data-bn="কাজ">Work</a><a href="#pricing" data-en="Pricing" data-bn="মূল্য">Pricing</a><a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
     </nav>
     <div class="navtools"><button class="iconbtn" id="langBtn" type="button" aria-label="Switch language">বাংলা</button><button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle theme">◐</button><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button></div>
   </div></header>
@@ -139,9 +166,28 @@ footer{padding:30px 0}
       <div class="eyebrow" data-en="Independent web development studio · Bangladesh" data-bn="স্বাধীন ওয়েব ডেভেলপমেন্ট স্টুডিও · বাংলাদেশ">Independent web development studio · Bangladesh</div>
       <h1 data-en="WE BUILD<br><em>YOUR</em> DIGITAL<br>EDGE." data-bn="আপনার<br><em>ডিজিটাল</em><br>পরিচয় গড়ি।">WE BUILD<br><em>YOUR</em> DIGITAL<br>EDGE.</h1>
       <div class="hero-bottom"><p class="hero-copy" data-en="Fast, mobile-first websites and online stores that make your business look credible and turn visitors into customers." data-bn="দ্রুত, মোবাইল-ফ্রেন্ডলি ওয়েবসাইট ও অনলাইন স্টোর—যা আপনার ব্যবসাকে বিশ্বাসযোগ্য করে এবং ভিজিটরকে কাস্টমারে রূপান্তর করে।">Fast, mobile-first websites and online stores that make your business look credible and turn visitors into customers.</p>
-        <div class="actions"><a class="btn" href="https://wa.me/8801870034368" target="_blank" rel="noopener" data-en="Start a project ↗" data-bn="প্রজেক্ট শুরু করুন ↗">Start a project ↗</a><a class="btn secondary" href="#work" data-en="Explore work ↓" data-bn="কাজ দেখুন ↓">Explore work ↓</a></div>
+        <div class="actions"><a class="btn" href="https://wa.me/8801870034368" target="_blank" rel="noopener" data-en="Start a project ↗" data-bn="প্রজেক্ট শুরু করুন ↗">Start a project ↗</a><a class="btn secondary" href="#work-preview" data-en="Explore work ↓" data-bn="কাজ দেখুন ↓">Explore work ↓</a></div>
       </div>
     </div></div>
+    <section id="work-preview"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">01 / A quick look</div><h2>Work in<br>shorts.</h2></div><p>Real projects, shown at a glance. Swipe to explore a few websites I have designed and built.</p></div>
+      <div class="short-tools"><p id="projectCount">Selected projects</p><button class="btn secondary" id="adminToggle" type="button">＋ Manage projects</button></div>
+      <div class="project-shorts" id="shortsTrack" aria-label="Project previews"></div>
+      <div class="admin-panel" id="adminPanel" hidden>
+        <div class="eyebrow">Project administration</div><h3 style="margin:6px 0 4px">Add a project preview</h3>
+        <p class="notice">Add an image or video URL for the vertical preview. Changes are saved in this browser only; this is not a secure multi-user admin system.</p>
+        <div class="admin-grid">
+          <div class="admin-field"><label for="adminName">Project name *</label><input id="adminName" placeholder="e.g. Fashionista"></div>
+          <div class="admin-field"><label for="adminCategory">Category / type</label><input id="adminCategory" placeholder="E-commerce · Fashion"></div>
+          <div class="admin-field full"><label for="adminDescription">Short description *</label><textarea id="adminDescription" rows="2" placeholder="What did you build?"></textarea></div>
+          <div class="admin-field full"><label for="adminMedia">Preview image or video URL</label><input id="adminMedia" type="url" placeholder="https://example.com/preview.jpg"></div>
+          <div class="admin-field"><label for="adminMediaType">Preview format</label><select id="adminMediaType"><option value="image">Image</option><option value="video">Video (MP4/WebM)</option><option value="text">Text cover only</option></select></div>
+          <div class="admin-field"><label for="adminLink">Live website URL *</label><input id="adminLink" type="url" placeholder="https://example.com"></div>
+        </div>
+        <div class="admin-actions"><button class="btn" id="saveProject" type="button">Save project</button><button class="btn secondary" id="closeAdmin" type="button">Close panel</button></div>
+        <div class="admin-list" id="adminList" aria-live="polite"></div>
+      </div>
+    </div></section>
     <section id="services"><div class="wrap">
       <div class="section-head"><div><div class="eyebrow">01 / What we do</div><h2 data-en="Built to<br>work hard." data-bn="কাজের জন্য<br>তৈরি।">Built to<br>work hard.</h2></div><p data-en="No bloated templates. Just purposeful design, clean development and the essentials your business needs to launch." data-bn="অপ্রয়োজনীয় টেমপ্লেট নয়। আপনার ব্যবসার জন্য প্রয়োজনীয় ডিজাইন, পরিষ্কার ডেভেলপমেন্ট এবং কার্যকর ফিচার।">No bloated templates. Just purposeful design, clean development and the essentials your business needs to launch.</p></div>
       <div class="grid">
@@ -151,13 +197,12 @@ footer{padding:30px 0}
       </div>
     </div></section>
     <section id="work"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">02 / Selected work</div><h2 data-en="Proof in<br>the browser." data-bn="কাজই<br>পরিচয়।">Proof in<br>the browser.</h2></div><p data-en="A selection of e-commerce projects and live builds." data-bn="ই-কমার্স প্রজেক্ট এবং লাইভ ওয়েবসাইটের নমুনা।">A selection of e-commerce projects and live builds.</p></div>
+      <div class="section-head"><div><div class="eyebrow">02 / Project details</div><h2 data-en="More about<br>the work." data-bn="প্রজেক্টের<br>বিস্তারিত।">More about<br>the work.</h2></div><p data-en="A selection of e-commerce projects and live builds." data-bn="ই-কমার্স প্রজেক্ট এবং লাইভ ওয়েবসাইটের নমুনা।">A selection of e-commerce projects and live builds.</p></div>
       <div class="grid projects" id="projectGrid">
         <article class="panel project"><div class="project-visual">FASHIONISTA</div><div class="project-body"><div class="tag">E-commerce · Fashion</div><h3>Fashionista</h3><p data-en="Fashion storefront with product-focused SEO and clean category URLs." data-bn="প্রোডাক্ট-কেন্দ্রিক SEO এবং পরিষ্কার ক্যাটাগরি URL-সহ ফ্যাশন স্টোর।">Fashion storefront with product-focused SEO and clean category URLs.</p><a class="project-link" href="https://fashion1sta.com/" target="_blank" rel="noopener">Visit website ↗</a></div></article>
         <article class="panel project"><div class="project-visual">STRDUST</div><div class="project-body"><div class="tag">E-commerce · Lifestyle</div><h3>Strdustshop</h3><p data-en="Online shopping experience with structured product and category pages." data-bn="গোছানো প্রোডাক্ট ও ক্যাটাগরি পেজসহ অনলাইন শপিং অভিজ্ঞতা।">Online shopping experience with structured product and category pages.</p><a class="project-link" href="https://strdustshop.vercel.app/" target="_blank" rel="noopener">Visit website ↗</a></div></article>
         <article class="panel project"><div class="project-visual">CLOUDSTR</div><div class="project-body"><div class="tag">E-commerce · Gadgets</div><h3>Cloudstr</h3><p data-en="Product-led storefront with a focus on usability and discoverability." data-bn="ব্যবহারযোগ্যতা ও সার্চে খুঁজে পাওয়ার সুবিধাকে গুরুত্ব দেওয়া স্টোরফ্রন্ট।">Product-led storefront with a focus on usability and discoverability.</p><a class="project-link" href="https://cloudstr.vercel.app/" target="_blank" rel="noopener">Visit website ↗</a></div></article>
       </div>
-      <details class="admin"><summary>Project editor — demo only</summary><p class="notice">This browser-only demo adds a card to the current page. It does not save to GitHub or a database and is not a secure admin panel.</p><label for="pName">Project name</label><input id="pName" placeholder="Your project name"><label for="pUrl">Website URL</label><input id="pUrl" type="url" placeholder="https://example.com"><label for="pDesc">Short description</label><textarea id="pDesc" rows="2" placeholder="What did you build?"></textarea><button class="btn" id="addProject" type="button">Add preview card</button></details>
     </div></section>
     <section id="process"><div class="wrap">
       <div class="section-head"><div><div class="eyebrow">03 / The process</div><h2 data-en="Simple.<br>Focused.<br>Delivered." data-bn="সহজ।<br>মনোযোগী।<br>সম্পন্ন।">Simple.<br>Focused.<br>Delivered.</h2></div><p data-en="A clear process keeps the project moving and avoids unnecessary complexity." data-bn="পরিষ্কার প্রক্রিয়া প্রজেক্টকে এগিয়ে রাখে এবং অপ্রয়োজনীয় জটিলতা কমায়।">A clear process keeps the project moving and avoids unnecessary complexity.</p></div>
@@ -192,22 +237,70 @@ footer{padding:30px 0}
     menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
     nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
     document.getElementById('year').textContent=new Date().getFullYear();
-    document.getElementById('addProject').addEventListener('click',()=>{
-      const name=document.getElementById('pName').value.trim();
-      const url=document.getElementById('pUrl').value.trim();
-      const desc=document.getElementById('pDesc').value.trim();
-      if(!name||!url||!desc){alert('Please complete all fields.');return}
-      try{const parsed=new URL(url);if(!['http:','https:'].includes(parsed.protocol))throw new Error()}catch(e){alert('Enter a valid http or https URL.');return}
-      const card=document.createElement('article');card.className='panel project';
-      const visual=document.createElement('div');visual.className='project-visual';visual.textContent=name;
-      const body=document.createElement('div');body.className='project-body';
-      const tag=document.createElement('div');tag.className='tag';tag.textContent='Added preview';
-      const title=document.createElement('h3');title.textContent=name;
-      const paragraph=document.createElement('p');paragraph.textContent=desc;
-      const link=document.createElement('a');link.className='project-link';link.href=url;link.target='_blank';link.rel='noopener';link.textContent='Visit website ↗';
-      body.append(tag,title,paragraph,link);card.append(visual,body);document.getElementById('projectGrid').append(card);
-      document.getElementById('pName').value='';document.getElementById('pUrl').value='';document.getElementById('pDesc').value='';
+
+    const projectStoreKey='57rdu57-projects-v1';
+    const initialProjects=[
+      {id:'fashionista',name:'Fashionista',category:'E-commerce · Fashion',description:'Fashion storefront with product-focused SEO and clean category URLs.',media:'',mediaType:'text',url:'https://fashion1sta.com/'},
+      {id:'strdust',name:'Strdustshop',category:'E-commerce · Lifestyle',description:'Online shopping experience with structured product and category pages.',media:'',mediaType:'text',url:'https://strdustshop.vercel.app/'},
+      {id:'cloudstr',name:'Cloudstr',category:'E-commerce · Gadgets',description:'Product-led storefront with a focus on usability and discoverability.',media:'',mediaType:'text',url:'https://cloudstr.vercel.app/'}
+    ];
+    let projects=initialProjects;
+    try{const stored=localStorage.getItem(projectStoreKey);if(stored){const parsed=JSON.parse(stored);if(Array.isArray(parsed))projects=parsed;}}catch(e){}
+    const shortsTrack=document.getElementById('shortsTrack');
+    const adminList=document.getElementById('adminList');
+    function validHttpUrl(value){try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)}catch(e){return false}}
+    function renderProjects(){
+      shortsTrack.replaceChildren();
+      projects.forEach(project=>{
+        const card=document.createElement('article');card.className='short-card';
+        const media=document.createElement('div');media.className='short-media';
+        if(project.media && validHttpUrl(project.media) && project.mediaType==='image'){
+          const img=document.createElement('img');img.src=project.media;img.alt=project.name+' project preview';img.loading='lazy';img.onerror=()=>{img.remove();const fallback=document.createElement('div');fallback.className='short-placeholder';fallback.textContent=project.name;media.prepend(fallback)};media.append(img);
+        }else if(project.media && validHttpUrl(project.media) && project.mediaType==='video'){
+          const video=document.createElement('video');video.src=project.media;video.muted=true;video.loop=true;video.autoplay=true;video.playsInline=true;video.preload='metadata';media.append(video);
+        }else{
+          const cover=document.createElement('div');cover.className='short-placeholder';cover.textContent=project.name;media.append(cover);
+        }
+        const overlay=document.createElement('div');overlay.className='short-overlay';
+        const strong=document.createElement('strong');strong.textContent=project.name;
+        const category=document.createElement('span');category.textContent=project.category||'Selected project';
+        overlay.append(strong,category);media.append(overlay);
+        const info=document.createElement('div');info.className='short-info';
+        const desc=document.createElement('p');desc.textContent=project.description;
+        const link=document.createElement('a');link.href=project.url;link.target='_blank';link.rel='noopener';link.textContent='View live project ↗';
+        info.append(desc,link);card.append(media,info);shortsTrack.append(card);
+      });
+      document.getElementById('projectCount').textContent=projects.length+' selected project'+(projects.length===1?'':'s')+' · swipe to explore';
+      renderAdminList();
+    }
+    function saveProjects(){try{localStorage.setItem(projectStoreKey,JSON.stringify(projects));}catch(e){alert('Could not save. Browser storage may be disabled or full.');}}
+    function renderAdminList(){
+      adminList.replaceChildren();
+      projects.forEach(project=>{
+        const row=document.createElement('div');row.className='admin-row';
+        const label=document.createElement('span');label.textContent=project.name+' — '+project.category;
+        const remove=document.createElement('button');remove.type='button';remove.textContent='Remove';
+        remove.addEventListener('click',()=>{if(confirm('Remove '+project.name+' from this browser preview?')){projects=projects.filter(p=>p.id!==project.id);saveProjects();renderProjects();}});
+        row.append(label,remove);adminList.append(row);
+      });
+    }
+    document.getElementById('adminToggle').addEventListener('click',()=>{const panel=document.getElementById('adminPanel');panel.hidden=!panel.hidden;if(!panel.hidden)panel.scrollIntoView({behavior:'smooth',block:'nearest'});});
+    document.getElementById('closeAdmin').addEventListener('click',()=>{document.getElementById('adminPanel').hidden=true;});
+    document.getElementById('saveProject').addEventListener('click',()=>{
+      const name=document.getElementById('adminName').value.trim();
+      const category=document.getElementById('adminCategory').value.trim()||'Selected project';
+      const description=document.getElementById('adminDescription').value.trim();
+      const media=document.getElementById('adminMedia').value.trim();
+      const mediaType=document.getElementById('adminMediaType').value;
+      const url=document.getElementById('adminLink').value.trim();
+      if(!name||!description||!url){alert('Project name, description and live website URL are required.');return}
+      if(!validHttpUrl(url)||(media&&!validHttpUrl(media))){alert('Please enter valid http or https URLs.');return}
+      projects.push({id:'project-'+Date.now(),name,category,description,media,mediaType,url});
+      saveProjects();renderProjects();
+      ['adminName','adminCategory','adminDescription','adminMedia','adminLink'].forEach(id=>document.getElementById(id).value='');
+      document.getElementById('adminMediaType').value='image';
     });
+    renderProjects();
   </script>
 </body>
 </html>
